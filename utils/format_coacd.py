@@ -4,8 +4,8 @@ import numpy as np
 import trimesh
 import coacd
 
-def process_mesh(input_file, output_dir, threshold=0.01, max_convex_hull=-1, preprocess_mode="auto",
-                 preprocess_resolution=20, resolution=2000, mcts_nodes=20, mcts_iterations=150,
+def process_mesh(input_file, output_dir, threshold=0.005, max_convex_hull=-1, preprocess_mode="auto",
+                 preprocess_resolution=20000, resolution=200000, mcts_nodes=20, mcts_iterations=150,
                  mcts_max_depth=3, pca=False, no_merge=False, decimate=False, max_ch_vertex=256,
                  extrude=False, extrude_margin=0.01, apx_mode="ch", seed=0, quiet=False):
     if not os.path.isfile(input_file):

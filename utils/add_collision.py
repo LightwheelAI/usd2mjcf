@@ -72,14 +72,16 @@ def add_collision_to_only_visual_mjcf(mjcf_path, preprocess_resolution=20, resol
                 geom_pos = geom.get('pos',[0,0,0])
                 geom_euler = geom.get('euler')
                 geom_quat = geom.get('quat')
+                geom_scale = geom.get('scale', '1 1 1')
                 
             if visual_mesh_name:
                 # 获取对应的视觉mesh文件
                 for mesh in asset_elem.findall('mesh'):
                     if mesh.get('name') == visual_mesh_name:
+                        geom_scale = mesh.get('scale', geom_scale)
                         mesh_file = mesh.get('file', '')
                         if mesh_file:
-                            bodies_needing_collision.append((geom_pos, geom_euler, geom_quat, visual_mesh_name))
+                            bodies_needing_collision.append((geom_pos, geom_euler, geom_quat, geom_scale, visual_mesh_name))
                             visual_meshes.append(mesh_file)
                             break
     
@@ -110,7 +112,7 @@ def add_collision_to_only_visual_mjcf(mjcf_path, preprocess_resolution=20, resol
     os.makedirs(collision_dir)
     
     collision_files_properties = {}
-    for geom_pos, geom_euler, geom_quat, visual_mesh_name in bodies_needing_collision:
+    for geom_pos, geom_euler, geom_quat, geom_scale, visual_mesh_name in bodies_needing_collision:
         # 从visual_mesh_name提取出基础名称（移除_mesh后缀）
         base_name = visual_mesh_name
         if '_mesh' in base_name:
@@ -126,7 +128,7 @@ def add_collision_to_only_visual_mjcf(mjcf_path, preprocess_resolution=20, resol
         for collision_file in collision_files:
             collision_file_name = os.path.basename(collision_file)
             print(f"生成子碰撞网格: {collision_file_name}")
-            collision_files_properties[collision_file_name] = (geom_pos, geom_euler, geom_quat)
+            collision_files_properties[collision_file_name] = (geom_pos, geom_euler, geom_quat, geom_scale)
         # if not collision_files:
         #     print(f"未能为物体 {base_name} 生成碰撞网格")
         #     continue
@@ -182,12 +184,14 @@ def add_collision_to_only_visual_mjcf(mjcf_path, preprocess_resolution=20, resol
         
         
         
-        geom_pos, geom_euler, geom_quat = collision_files_properties.get(collision_file)
+        geom_pos, geom_euler, geom_quat, geom_scale = collision_files_properties.get(collision_file)
         
         # 添加碰撞网格到asset
         collision_mesh = ET.SubElement(asset_elem, 'mesh')
         collision_mesh.set('file', f'collision/{collision_file}')
         collision_mesh.set('name', mesh_name)
+        if geom_scale is not None:
+            collision_mesh.set('scale', ' '.join(map(str, geom_scale)) if isinstance(geom_scale, list) else geom_scale)
         collision_mesh.tail = '\n    '
         
         # 添加碰撞几何体到body
@@ -201,6 +205,7 @@ def add_collision_to_only_visual_mjcf(mjcf_path, preprocess_resolution=20, resol
             collision_geom.set('euler', geom_euler)
         if geom_quat is not None:
             collision_geom.set('quat', geom_quat)
+            
         
         collision_geom.tail = '\n        '
     

@@ -167,7 +167,7 @@ class UsdToMjcf(SRL):
 
         output_dir.mkdir(parents=True, exist_ok=True)
 
-        #self.save_graphviz(output_dir=output_dir.as_posix(), name=self._graph.name)
+        self.save_graphviz(output_dir=output_dir.as_posix(), name=self._graph.name)
         mjcf_str = self.to_str(output_dir=output_dir.as_posix(), quiet=True, **kwargs)
 
         with open(output_file.as_posix(), "w") as file:
@@ -309,7 +309,7 @@ class UsdToMjcf(SRL):
             integrator="RK4",
             timestep=0.01
         )
-        custom = mjcf.Custom()
+        #custom = mjcf.Custom()
         self.asset = mjcf.Asset()
         self.worldbody = mjcf.Worldbody()
         self.actuator = mjcf.Actuator()
@@ -322,19 +322,33 @@ class UsdToMjcf(SRL):
         visual_geom = mjcf.Geom(
             conaffinity="0",
             contype="0",
-            group="1",
+            group="2",
             type="mesh"
         )
         visual_default.add_child(visual_geom)
         self.default.add_child(visual_default)
+        
+        #region class
+        region_default = mjcf.Default(
+            class_="region"
+        )
+        region_geom = mjcf.Geom(
+            group="1",
+            conaffinity="0",
+            contype="0",
+            rgba="0 1 0 0",
+            mass="0"
+        )
+        region_default.add_child(region_geom)
+        self.default.add_child(region_default)
         
         #collision class
         collision_default = mjcf.Default(
             class_="collision"
         )
         collision_geom = mjcf.Geom(
-            group="0"
-            # rgba="0 0 0 1"
+            group="3",
+            rgba="1 1 1 0.5"
         )
         collision_default.add_child(collision_geom)
         self.default.add_child(collision_default)
@@ -342,11 +356,10 @@ class UsdToMjcf(SRL):
         mujoco.add_children([
             compiler,
             option,
-            custom,
+            self.default,
             self.asset,
             self.worldbody,
-            self.actuator,
-            self.default
+            self.actuator
         ])
         
         # default light
@@ -368,7 +381,7 @@ class UsdToMjcf(SRL):
     def _add_geometry(self, parent_element: mjcf.Element,node: TransformNode) -> None:
             # A geometry node should never be the root node.
             assert not node.is_root
-
+            print(node)
             # NOTE (roflaherty): This is a hack to deal with the hidden camera geometry prims that only
             # exist when converting from an open stage in Isaac Sim using the USD to MJCF Exporter
             # extension.
@@ -609,13 +622,13 @@ class UsdToMjcf(SRL):
                 " `UsdGeom.Sphere`, `UsdGeom.Mesh`."
             )
 
-        if prim_helper.is_collider(prim):
+        if prim_helper.is_visible(prim):
             for geometry_visual in geometry_visuals:
-                #geometry_visual.class_ = "collision"
                 geometry_visual.class_ = "visual"
+        
         else:
             for geometry_visual in geometry_visuals:
-                geometry_visual.class_ = "visual"
+                geometry_visual.class_ = "region"
                 
         return geometry_visuals
     

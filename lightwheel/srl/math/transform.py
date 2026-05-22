@@ -108,23 +108,20 @@ class Transform:
             z) if `as_quat` is true and `as_wxyz` is true, or a 3-dimensional vector as the roll,
             pitch, yaw angles if `as_rpy` is true.
         """
-        gf_rot = Gf.Matrix4d(transform.T).ExtractRotation()
-        gf_rot_mat = Gf.Matrix3d(gf_rot)
-        rot_mat = np.array(gf_rot_mat)
-
+        matrix = Gf.Matrix4d(transform.T)
+        matrix.Orthonormalize()
+        quat = matrix.ExtractRotationQuat()
+        
         if as_quat:
-
-            matrix = Gf.Matrix4d(transform.T)
-            result = matrix.ExtractRotation().GetQuaternion()
+            
             if as_wxyz:
-                return np.array([result.GetReal(),result.GetImaginary()[0], result.GetImaginary()[1], result.GetImaginary()[2]])
+                return np.array([quat.GetReal(),quat.GetImaginary()[0], quat.GetImaginary()[1], quat.GetImaginary()[2]])
             else:   
-                return np.array([result.GetImaginary()[0], result.GetImaginary()[1], result.GetImaginary()[2],result.GetReal()]) 
+                return np.array([quat.GetImaginary()[0], quat.GetImaginary()[1], quat.GetImaginary()[2],quat.GetReal()]) 
         elif as_rpy:
-            result = Rotation.from_matrix(rot_mat).as_euler("xyz", degrees=False)
-            return result
+            return Rotation.from_quat(quat).as_euler("xyz", degrees=False)
         else:
-            result = rot_mat.T
+            result = matrix.ExtractRotationMatrix()
             return result
 
     @staticmethod
