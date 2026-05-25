@@ -1,0 +1,8 @@
+.history/
+.vscode/
+
+__pycache__/
+*.pyc
+
+*.egg-info/
+
