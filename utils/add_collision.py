@@ -33,7 +33,7 @@ def find_parent(root, target):
                 return parent
     return None
 
-def add_collision_to_only_visual_mjcf(mjcf_path, preprocess_resolution=20, resolution=2000, params = None):
+def add_collision_from_visual(mjcf_path, preprocess_resolution=20, resolution=2000, params = None):
     """
     Add collision geometries to MJCF file based on VHACD decomposition
     
@@ -129,11 +129,6 @@ def add_collision_to_only_visual_mjcf(mjcf_path, preprocess_resolution=20, resol
             collision_file_name = os.path.basename(collision_file)
             print(f"生成子碰撞网格: {collision_file_name}")
             collision_files_properties[collision_file_name] = (geom_pos, geom_euler, geom_quat, geom_scale)
-        # if not collision_files:
-        #     print(f"未能为物体 {base_name} 生成碰撞网格")
-        #     continue
-        
-        # collision_files_map[base_name] = collision_files
     
     # 确认是否生成了碰撞网格
     collision_dir = os.path.join(model_dir, 'collision')

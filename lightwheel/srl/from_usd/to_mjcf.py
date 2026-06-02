@@ -126,7 +126,13 @@ class UsdToMjcf(SRL):
         usd_to_mjcf._usd_path = Path(usd_path)
         return usd_to_mjcf
 
-    def save_to_file(self, mjcf_output_path: PathLike, quiet: bool = False, **kwargs: Any) -> Path:
+    def save_to_file(
+        self,
+        mjcf_output_path: PathLike,
+        quiet: bool = False,
+        write_xml: bool = True,
+        **kwargs: Any,
+    ) -> Path:
         """Convert the USD to a MJCF and save to file.
 
         Args:
@@ -137,6 +143,7 @@ class UsdToMjcf(SRL):
                 extensions (usually the ".mjcf" extension) and directory paths are assumed to not
                 have extensions.
             quiet: If true, nothing is printed or written to the logs.
+            write_xml: If true, write MJCF XML to disk. If false, skip writing XML.
         """
         if not isinstance(mjcf_output_path, Path):
             mjcf_output_path = Path(mjcf_output_path)
@@ -170,8 +177,9 @@ class UsdToMjcf(SRL):
         self.save_graphviz(output_dir=output_dir.as_posix(), name=self._graph.name)
         mjcf_str = self.to_str(output_dir=output_dir.as_posix(), quiet=True, **kwargs)
 
-        with open(output_file.as_posix(), "w") as file:
-            file.write(mjcf_str)
+        if write_xml:
+            with open(output_file.as_posix(), "w") as file:
+                file.write(mjcf_str)
 
         # Log result
         if not quiet:
@@ -230,7 +238,7 @@ class UsdToMjcf(SRL):
             mesh_dir = Path(mesh_dir)
 
         if mesh_dir is None:
-            mesh_dir = output_dir / "visuals"
+            mesh_dir = output_dir / "meshes"
         self._mesh_dir_path = mesh_dir.expanduser().resolve()
         self._material_file_path = self._mesh_dir_path / "materials.mtl"
         self._output_dir_path = output_dir
@@ -359,22 +367,22 @@ class UsdToMjcf(SRL):
             self.default,
             self.asset,
             self.worldbody,
-            self.actuator
+            # self.actuator
         ])
         
         # default light
-        test_light = mjcf.Light(
-            cutoff=100,
-            diffuse=[1, 1, 1],
-            dir=[-0, 0, -1.3],
-            directional=True,
-            exponent=1,
-            pos=[0, 0, 1.3],
-            specular=[.1, .1, .1]
-        )
-        self.worldbody.add_children([
-            test_light
-        ])
+        # test_light = mjcf.Light(
+        #     cutoff=100,
+        #     diffuse=[1, 1, 1],
+        #     dir=[-0, 0, -1.3],
+        #     directional=True,
+        #     exponent=1,
+        #     pos=[0, 0, 1.3],
+        #     specular=[.1, .1, .1]
+        # )
+        # self.worldbody.add_children([
+        #     test_light
+        # ])
 
         return mujoco
     
@@ -410,7 +418,7 @@ class UsdToMjcf(SRL):
             return
 
     def _need_collision_filter(self, prim):
-        return prim.HasAPI(UsdPhysics.CollisionAPI)
+        return False#prim.HasAPI(UsdPhysics.CollisionAPI)
 
     def _get_geometry(
         self, node: TransformNode
@@ -614,18 +622,19 @@ class UsdToMjcf(SRL):
                     
                     geometry_visual = self._generate_subset_geometry(mesh,subset,subset_material,geom_name,scale,origin,quat_wxyz)
                     if geometry_visual is not None:
-                        geometry_visuals.append(geometry_visual)
-                    
+                        geometry_visuals.append(geometry_visual)           
         else:
             raise RuntimeError(
                 "Invalid prim type. Valid types: `UsdGeom.Cylinder`, `UsdGeom.Capsule`,`UsdGeom.Cube`,"
                 " `UsdGeom.Sphere`, `UsdGeom.Mesh`."
             )
 
-        if prim_helper.is_visible(prim):
+        if prim_helper.is_collider(prim):
+            for geometry_visual in geometry_visuals:
+                geometry_visual.class_ = "collision"
+        elif prim_helper.is_visible(prim):
             for geometry_visual in geometry_visuals:
                 geometry_visual.class_ = "visual"
-        
         else:
             for geometry_visual in geometry_visuals:
                 geometry_visual.class_ = "region"
@@ -733,16 +742,52 @@ class UsdToMjcf(SRL):
                     texture_name = texture_name.replace('.JPG','.png')
                     texture_path = self._mesh_dir_path / 'textures' / texture_name
                     relative_texture_path = os.path.relpath(texture_path, self._output_dir_path)
+                    rgb_name = material_name
                     mjcf_texture = mjcf.Texture(
-                        name=material_name,
+                        name=rgb_name,
                         file=relative_texture_path,
                         type="2d"
                     )
-                    if mjcf_material is not None:
-                        mjcf_material.texture = material_name
-                    self.asset.add_child(mjcf_texture)          
-            
-            
+                    self.asset.add_child(mjcf_texture)   
+                    mjcf_material.add_child(
+                        mjcf.Layer(texture=material_name, role='rgb')
+                    )
+                    
+                if mjcf_material_dict.get('ORM_texture'):
+                    texture_name =mjcf_material_dict.get('ORM_texture')
+                    texture_name = texture_name.replace('.jpg','.png')
+                    texture_name = texture_name.replace('.JPG','.png')
+                    texture_path = self._mesh_dir_path / 'textures' / texture_name
+                    relative_texture_path = os.path.relpath(texture_path, self._output_dir_path)
+                    orm_name = material_name+'_ORM'
+                    mjcf_texture = mjcf.Texture(
+                        name=orm_name,
+                        file=relative_texture_path,
+                        type="2d"
+                    )
+                    self.asset.add_child(mjcf_texture)   
+                    mjcf_material.add_child(
+                        mjcf.Layer(texture=orm_name, role='orm')
+                    )
+                    
+                if mjcf_material_dict.get('normal_texture'):
+                    texture_name =mjcf_material_dict.get('normal_texture')
+                    texture_name = texture_name.replace('.jpg','.png')
+                    texture_name = texture_name.replace('.JPG','.png')
+                    texture_path = self._mesh_dir_path / 'textures' / texture_name
+                    relative_texture_path = os.path.relpath(texture_path, self._output_dir_path)
+                    normal_name = material_name+'_NRM'
+                    mjcf_texture = mjcf.Texture(
+                        name=normal_name,
+                        file=relative_texture_path,
+                        type="2d"
+                    )
+                    self.asset.add_child(mjcf_texture)   
+                    mjcf_material.add_child(
+                        mjcf.Layer(texture=normal_name, role='normal')
+                    )
+                    
+                    
             if mjcf_material is not None:
                 return True
             else:

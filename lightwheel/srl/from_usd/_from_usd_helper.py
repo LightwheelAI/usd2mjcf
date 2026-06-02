@@ -33,6 +33,7 @@ class NodeType(Enum):
 class MaterialType(Enum):
     UsdPreviewSurface = "UsdPreviewSurface"
     OmniPBR = "OmniPBR"
+    OmniGlass = "OmniGlass"
     UnSupportedMaterialType = "UnSupportedMaterialType"
 
 class UsdMaterialWrapper:
@@ -61,6 +62,9 @@ class UsdMaterialWrapper:
         elif materail_type == MaterialType.OmniPBR.value:
             material_properties = UsdMaterialWrapper.get_OmniPBR_properties(material)
             return UsdMaterialWrapper(material_name,MaterialType.OmniPBR,material_properties)
+        elif materail_type == MaterialType.OmniGlass.value:
+            material_properties = UsdMaterialWrapper.get_OmniGlass_properties(material)            
+            return UsdMaterialWrapper(material_name,MaterialType.OmniGlass,material_properties)
         else:
             return UsdMaterialWrapper(material_name,MaterialType.UnSupportedMaterialType,None)
         
@@ -115,7 +119,20 @@ class UsdMaterialWrapper:
             input_value = input.Get()
             property_dict[input_name] = input_value
         return property_dict
-
+    
+    @classmethod
+    def get_OmniGlass_properties(cls,material:UsdShade.Material)->dict:
+        property_dict = {}
+        shader, sourceName, sourceType = material.ComputeSurfaceSource(renderContext="mdl")
+        if not shader:
+            return None
+        inputs = shader.GetInputs()
+        for input in inputs:
+            input_name = input.GetFullName()
+            input_value = input.Get()
+            property_dict[input_name] = input_value
+        return property_dict
+    
     def export_mtl(self,mtl_file_path):
         
         #textures_output_dir = os.path.join(mtl_file_path.parent)
@@ -193,6 +210,18 @@ class UsdMaterialWrapper:
                         relative_path = os.path.relpath(new_texture_path, source_path)
                         relative_path = os.path.join(os.sep, relative_path)
                         mtl_file.write(f"map_Bump {relative_path}\n")
+                        
+                if self.material_properties.get('inputs:ORM_texture'):
+                    old_texture_path = self.material_properties.get('inputs:ORM_texture').resolvedPath
+                    new_texture_path = export_texture(old_texture_path,textures_output_dir)
+                    # if new_texture_path:
+                    #     relative_path = os.path.relpath(new_texture_path, source_path)
+                    #     relative_path = os.path.join(os.sep, relative_path)
+                    #     mtl_file.write(f"map_ORM {relative_path}\n")
+        else:
+            #skip export mtl file for unsupported material type
+            return
+            
             
     def export_mjcf_material(self)->dict:
         #mjcf material properties        
@@ -225,11 +254,32 @@ class UsdMaterialWrapper:
                 mjcf_material['rgba'] = list(self.material_properties.get('inputs:diffuse_color_constant'))+[1.0]
             # if self.material_properties.get('inputs:specular_level'):
             #     mjcf_material['specular'] = self.material_properties.get('inputs:specular_level')
+            
+            ############################################################################################################################
+            #necessary texture for this program
             if self.material_properties.get('inputs:diffuse_texture'):
                 texture_path = self.material_properties.get('inputs:diffuse_texture').resolvedPath
                 texture_name = os.path.basename(texture_path)
                 mjcf_material['diffuse_texture'] = texture_name
+                
+            if self.material_properties.get('inputs:normalmap_texture'):
+                normal_texture_path = self.material_properties.get('inputs:normalmap_texture').resolvedPath
+                normal_texture_name = os.path.basename(normal_texture_path)
+                mjcf_material['normal_texture'] = normal_texture_name
             
+            if self.material_properties.get('inputs:ORM_texture'):
+                ORM_texture_path = self.material_properties.get('inputs:ORM_texture').resolvedPath
+                ORM_texture_name = os.path.basename(ORM_texture_path)
+                mjcf_material['ORM_texture'] = ORM_texture_name
+                            
+        elif self.material_type == MaterialType.OmniGlass:
+            if self.material_properties.get('inputs:glass_color'):
+                mjcf_material['rgba'] = list(self.material_properties.get('inputs:glass_color'))+[0.5]
+            else:
+                mjcf_material['rgba'] = [1.0,1.0,1.0,0.5]
+        else:
+            raise Warning(f"Unsupported material type: {self.material_type}")
+        
         return mjcf_material
     
     def get_urdf_material(self)->dict:

@@ -3554,3 +3554,28 @@ class Worldbody(Element):
     ):
         super().__init__()
         self._attribute_names = []
+
+class Layer(Element):
+    """
+    This element binds a texture asset to a material for a specific rendering role.
+    Only used in this project.
+
+    :param texture:
+        Name of the texture asset referenced by this layer.
+    :param role:
+        Role of the texture in rendering. Common values: rgb, orm, normal.
+    :param class_:
+        Defaults class for setting unspecified attributes.
+    """
+    @capture_kwargs
+    def __init__(
+        self,
+        texture: str,
+        role: str,
+        class_: str = None,
+    ):
+        super().__init__()
+        self.texture = texture
+        self.role = role
+        self.class_ = class_
+        self._attribute_names = ['texture', 'role', 'class_']

@@ -1,0 +1,5407 @@
+{
+  "usd_file": "/home/jiapeng_li/Downloads/meta_asset/3BRAPT027/3BRAPT027.usd",
+  "root_path": "/root",
+  "node_count": 225,
+  "nodes": [
+    {
+      "name": "Toothpaste008",
+      "model_name": "Toothpaste008",
+      "path": "/root/Toothpaste008",
+      "translation_world": [
+        -4.330780438433032,
+        0.08057739958462638,
+        1.2763158786389726
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.5199521780014038,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.8541953714412159
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 242.65808749477915
+      }
+    },
+    {
+      "name": "Toothpaste009",
+      "model_name": "Toothpaste009",
+      "path": "/root/Toothpaste009",
+      "translation_world": [
+        -4.425823051606148,
+        1.915802221416078,
+        1.20574820040824
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.8987625241279603,
+        "x": 0.02574424775822367,
+        "y": -0.0014368663305683494,
+        "z": -0.4376769291905262
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.058718401794956056,
+          -0.0032772561589804235,
+          -0.9982692066184926
+        ],
+        "angle_degrees": 52.00823938467626
+      }
+    },
+    {
+      "name": "Shampoo006",
+      "model_name": "Shampoo006",
+      "path": "/root/Shampoo006",
+      "translation_world": [
+        -4.129966791800794,
+        0.7356943724026155,
+        1.2647545029172484
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7039070129394532,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7102921350646202
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.51737842448898
+      }
+    },
+    {
+      "name": "Pen032",
+      "model_name": "Pen032",
+      "path": "/root/Pen032",
+      "translation_world": [
+        -0.9575206892433044,
+        -19.110355342738856,
+        0.7542194524015828
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "Eyeglass039",
+      "model_name": "Eyeglass039",
+      "path": "/root/Eyeglass039",
+      "translation_world": [
+        -2.2902684409185583,
+        -2.367511201248904,
+        0.7893764727661086
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9287144541740417,
+        "x": -0.05768861618722329,
+        "y": 0.024071253824071277,
+        "z": -0.3654887972427501
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.15558059001481805,
+          0.06491783162541678,
+          -0.9856877574301586
+        ],
+        "angle_degrees": 43.52939896579165
+      }
+    },
+    {
+      "name": "Window172",
+      "model_name": "Window172",
+      "path": "/root/Window172",
+      "translation_world": [
+        -4.163415820007961,
+        -4.3775471419844125,
+        1.7504981642721724
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "Window172_01",
+      "model_name": "Window172",
+      "path": "/root/Window172_01",
+      "translation_world": [
+        0.6688717293578039,
+        -4.926382655023922,
+        1.750498164272173
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "Window172_03",
+      "model_name": "Window172",
+      "path": "/root/Window172_03",
+      "translation_world": [
+        4.810978359186476,
+        -4.410955630393251,
+        1.7504981642722068
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "WallArt041",
+      "model_name": "WallArt041",
+      "path": "/root/WallArt041",
+      "translation_world": [
+        -6.379292547190641,
+        -2.5426698045329332,
+        1.9704716171991608
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Eraser005",
+      "model_name": "Eraser005",
+      "path": "/root/Eraser005",
+      "translation_world": [
+        3.187218054206026,
+        -3.0526274525911368,
+        0.7566502016955261
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Humidifier003",
+      "model_name": "Humidifier003",
+      "path": "/root/Humidifier003",
+      "translation_world": [
+        -2.2337059343009744,
+        -4.0176910598553155,
+        0.1606288552274715
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Shelf150",
+      "model_name": "Shelf151",
+      "path": "/root/Shelf150",
+      "translation_world": [
+        -4.268708874191143,
+        2.7465707082169764,
+        1.2908168521866326
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Scissor051",
+      "model_name": "Scissor051",
+      "path": "/root/Scissor051",
+      "translation_world": [
+        -2.3090835459114696,
+        -3.370545985871286,
+        0.7784580056435998
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9969238638877869,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.07837607805348139
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 8.990457490056981
+      }
+    },
+    {
+      "name": "SoapDispenser012",
+      "model_name": "SoapDispenser001",
+      "path": "/root/SoapDispenser012",
+      "translation_world": [
+        4.595330004033776,
+        1.4344369646572885,
+        1.530743209551431
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9687131643295288,
+        "x": 0.00041908806456321737,
+        "y": -0.001695495826939146,
+        "z": -0.24817686216439733
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0016886251344874338,
+          -0.006831635426725736,
+          -0.9999752383447059
+        ],
+        "angle_degrees": 28.740035895349962
+      }
+    },
+    {
+      "name": "Wall327",
+      "model_name": "Wall327",
+      "path": "/root/Wall327",
+      "translation_world": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Floor327",
+      "model_name": "Floor327",
+      "path": "/root/Floor327",
+      "translation_world": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Pot082",
+      "model_name": "Pot082",
+      "path": "/root/Pot082",
+      "translation_world": [
+        0.8926792144730981,
+        4.648873806019108,
+        0.9731447099385543
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999867081642151,
+        "x": 1.6719274457800393e-07,
+        "y": -2.9955002465332857e-07,
+        "z": -0.005155918422477421
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          3.242734475375802e-05,
+          -5.809828617233032e-05,
+          -0.9999999977865283
+        ],
+        "angle_degrees": 0.5908273492802059
+      }
+    },
+    {
+      "name": "ShoeCabinet002",
+      "model_name": "ShoeCabinet002",
+      "path": "/root/ShoeCabinet002",
+      "translation_world": [
+        -3.51801821486797,
+        3.7838769735094573,
+        0.510248601436615
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "WallArt050",
+      "model_name": "WallArt050",
+      "path": "/root/WallArt050",
+      "translation_world": [
+        -1.8242120608112238,
+        3.6884615899360034,
+        1.9704716171997836
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Dustpan007",
+      "model_name": "Dustpan007",
+      "path": "/root/Dustpan007",
+      "translation_world": [
+        -3.5503280883213892,
+        2.4007274475062297,
+        0.5280653834342957
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Broom011",
+      "model_name": "Broom011",
+      "path": "/root/Broom011",
+      "translation_world": [
+        -3.7023670180033728,
+        1.9741959804653253,
+        0.5418924093246245
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Toy021",
+      "model_name": "Toy021",
+      "path": "/root/Toy021",
+      "translation_world": [
+        -3.4751161629370584,
+        4.582367133831152,
+        1.0993455487000139
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Plant021",
+      "model_name": "Plant021",
+      "path": "/root/Plant021",
+      "translation_world": [
+        -3.5323588848114014,
+        3.7935168743133545,
+        1.1699109077453613
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999948143959045,
+        "x": 0.0031603180475059736,
+        "y": 0.0006192571716145043,
+        "z": -9.575721391367826e-06
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.9813336206807399,
+          0.1922901028371345,
+          -0.002973427738083769
+        ],
+        "angle_degrees": 0.36903494431776296
+      }
+    },
+    {
+      "name": "PhotoFrame003",
+      "model_name": "PhotoFrame003",
+      "path": "/root/PhotoFrame003",
+      "translation_world": [
+        -3.693318067756933,
+        4.268059122784543,
+        1.1405174731752266
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Toy024",
+      "model_name": "Toy024",
+      "path": "/root/Toy024",
+      "translation_world": [
+        -3.463712400846281,
+        4.33165213927376,
+        1.1029927730560252
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7105848193168639,
+        "x": -0.0011950638388056624,
+        "y": 0.001072067439921097,
+        "z": 0.7036097192693158
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.0016984710345946462,
+          0.0015236637865787893,
+          0.9999973968190168
+        ],
+        "angle_degrees": 89.43496445020509
+      }
+    },
+    {
+      "name": "Trashcan086",
+      "model_name": "Trashcan086",
+      "path": "/root/Trashcan086",
+      "translation_world": [
+        2.5796123728989877,
+        2.3392165854100297,
+        0.3421114981174469
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Microwave070",
+      "model_name": "Microwave070",
+      "path": "/root/Microwave070",
+      "translation_world": [
+        1.6982886276957476,
+        4.388625736680608,
+        1.0109091495400628
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Reamer004",
+      "model_name": "Reamer004",
+      "path": "/root/Reamer004",
+      "translation_world": [
+        -0.6836155917878023,
+        4.700469250246071,
+        0.9955069872304103
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.01075391937047251,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999421749372179
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 178.76766786037655
+      }
+    },
+    {
+      "name": "HandWash007",
+      "model_name": "HandWash007",
+      "path": "/root/HandWash007",
+      "translation_world": [
+        -1.5115030324489394,
+        3.5059806215239533,
+        0.9215094333681885
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7100101113319397,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7041914809243339
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 89.52852395935551
+      }
+    },
+    {
+      "name": "Toaster061",
+      "model_name": "Toaster061",
+      "path": "/root/Toaster061",
+      "translation_world": [
+        -1.141113723578935,
+        2.7761536062438585,
+        0.9493160777705641
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "CheeseGrater003",
+      "model_name": "CheeseGrater003",
+      "path": "/root/CheeseGrater003",
+      "translation_world": [
+        0.0028805308177615174,
+        4.709635218245965,
+        0.9860502092426189
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999421834945679,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.010753123644595436
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "angle_degrees": 1.2322409508820509
+      }
+    },
+    {
+      "name": "Cinnamon010",
+      "model_name": "Cinnamon010",
+      "path": "/root/Cinnamon010",
+      "translation_world": [
+        0.4743924465149412,
+        4.615499950949023,
+        0.924195490482806
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "UtensilSet015",
+      "model_name": "UtensilSet015",
+      "path": "/root/UtensilSet015",
+      "translation_world": [
+        0.5670494294954168,
+        4.709786044348699,
+        0.9764038406509519
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.5874785780906677,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.8092397174413569
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 251.95656773833142
+      }
+    },
+    {
+      "name": "OilBottle017",
+      "model_name": "OilBottle017",
+      "path": "/root/OilBottle017",
+      "translation_world": [
+        0.24627590605087138,
+        4.760456296893159,
+        0.9917249379296363
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Jar002",
+      "model_name": "Jar002",
+      "path": "/root/Jar002",
+      "translation_world": [
+        -0.2942802744573672,
+        4.71044830598649,
+        0.9719942810112099
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.004115759860724186,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999915302245159
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.5283673294406
+      }
+    },
+    {
+      "name": "Jar003",
+      "model_name": "Jar003",
+      "path": "/root/Jar003",
+      "translation_world": [
+        -0.48830609396937297,
+        4.68833634512825,
+        0.9360217548309688
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.004115759860724186,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999915302245159
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.5283673294406
+      }
+    },
+    {
+      "name": "HoneyBottle008",
+      "model_name": "HoneyBottle008",
+      "path": "/root/HoneyBottle008",
+      "translation_world": [
+        0.24184417956045662,
+        4.632074851337899,
+        0.9418329945987199
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Juice011",
+      "model_name": "Juice011",
+      "path": "/root/Juice011",
+      "translation_world": [
+        0.348212227776191,
+        4.666831316536233,
+        0.964823663181837
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9991495013237,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.04123437891616302
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 4.726451788465561
+      }
+    },
+    {
+      "name": "Shelf015",
+      "model_name": "Shelf015",
+      "path": "/root/Shelf015",
+      "translation_world": [
+        -0.9899187785579122,
+        4.692772009204508,
+        1.05781671883348
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999915361404419,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.004114322238144737
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "angle_degrees": 0.4714679297518895
+      }
+    },
+    {
+      "name": "Plate019",
+      "model_name": "Plate019",
+      "path": "/root/Plate019",
+      "translation_world": [
+        -0.9733245391339255,
+        4.701080818179093,
+        0.9475184864470109
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7146700620651245,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.6994617233186039
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          0.9999999999999999
+        ],
+        "angle_degrees": 88.76766785031776
+      }
+    },
+    {
+      "name": "RollingPin014",
+      "model_name": "RollingPin014",
+      "path": "/root/RollingPin014",
+      "translation_world": [
+        0.09676417339295569,
+        4.403742312119809,
+        0.8851861857515684
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7100081746479125,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7041934336055253
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          0.9999999999999999
+        ],
+        "angle_degrees": 89.52883911132814
+      }
+    },
+    {
+      "name": "Door200",
+      "model_name": "Door200",
+      "path": "/root/Door200",
+      "translation_world": [
+        -5.210503653622515,
+        -0.5680352298681397,
+        1.0025057291688413
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "Door200_01",
+      "model_name": "Door200",
+      "path": "/root/Door200_01",
+      "translation_world": [
+        4.119266917790748,
+        0.6514284613718884,
+        1.0025057291686779
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Door042",
+      "model_name": "Door042",
+      "path": "/root/Door042",
+      "translation_world": [
+        3.5312147325021246,
+        1.5859946620670524,
+        1.005000000000227
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.711427072853898e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884904
+      }
+    },
+    {
+      "name": "Door042_01",
+      "model_name": "Door042",
+      "path": "/root/Door042_01",
+      "translation_world": [
+        3.5312147325021703,
+        -0.5815148666966806,
+        1.005000000000227
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.711427072853898e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884904
+      }
+    },
+    {
+      "name": "Door042_02",
+      "model_name": "Door042",
+      "path": "/root/Door042_02",
+      "translation_world": [
+        -1.6945536307377735,
+        -1.2211160452647103,
+        1.005000000000227
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Window174",
+      "model_name": "Window174",
+      "path": "/root/Window174",
+      "translation_world": [
+        -0.8643357462780805,
+        -4.926382655023591,
+        1.7504981642722557
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "Window174_01",
+      "model_name": "Window174",
+      "path": "/root/Window174_01",
+      "translation_world": [
+        2.219012105820572,
+        -4.926382655023393,
+        1.7504981642723052
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "TvStand017",
+      "model_name": "TvStand017",
+      "path": "/root/TvStand017",
+      "translation_world": [
+        -1.4170131994930004,
+        -3.180048060009291,
+        0.24391222000122229
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Bookshelf004",
+      "model_name": "Bookshelf004",
+      "path": "/root/Bookshelf004",
+      "translation_world": [
+        -1.4301459192408916,
+        -0.37967058593761466,
+        0.6661647558211945
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Book076",
+      "model_name": "Book076",
+      "path": "/root/Book076",
+      "translation_world": [
+        -1.475514675383357,
+        -0.3917129693438415,
+        1.109571385014552
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Television002",
+      "model_name": "Television002",
+      "path": "/root/Television002",
+      "translation_world": [
+        -1.5940947659695064,
+        -3.226398760858428,
+        1.4265509177443823
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Plant063",
+      "model_name": "Plant063",
+      "path": "/root/Plant063",
+      "translation_world": [
+        -1.356083310575666,
+        1.1195860941861957,
+        0.6083731651306153
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "PhotoFrame015",
+      "model_name": "PhotoFrame015",
+      "path": "/root/PhotoFrame015",
+      "translation_world": [
+        -1.4482323841782188,
+        -4.261186796607646,
+        0.6585285858401869
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.5766360759735109,
+        "x": -0.0017245468316116075,
+        "y": -0.002442664148946931,
+        "z": 0.8169956518953773
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.002110825532421702,
+          -0.002989792888320659,
+          0.9999933027546016
+        ],
+        "angle_degrees": 109.57142341854264
+      }
+    },
+    {
+      "name": "Speaker008",
+      "model_name": "Speaker008",
+      "path": "/root/Speaker008",
+      "translation_world": [
+        -1.4262349754806465,
+        -3.88232943625314,
+        0.6709603733708356
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071000551309429,
+        "x": 0.0033331562154786452,
+        "y": 0.0030649569954666876,
+        "z": 0.7070990087265552
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.004713749888302977,
+          0.00433446252172128,
+          0.999979496288118
+        ],
+        "angle_degrees": 90.00108999878475
+      }
+    },
+    {
+      "name": "Speaker008_01",
+      "model_name": "Speaker008",
+      "path": "/root/Speaker008_01",
+      "translation_world": [
+        -1.4262349754806338,
+        -2.5484418732558787,
+        0.6709603733708397
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071000551309429,
+        "x": 0.0033331562154786452,
+        "y": 0.0030649569954666876,
+        "z": 0.7070990087265552
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.004713749888302977,
+          0.00433446252172128,
+          0.999979496288118
+        ],
+        "angle_degrees": 90.00108999878475
+      }
+    },
+    {
+      "name": "Router007",
+      "model_name": "Router007",
+      "path": "/root/Router007",
+      "translation_world": [
+        -1.4186546801463231,
+        -2.136996425962987,
+        0.5851160297245069
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Book078",
+      "model_name": "Book078",
+      "path": "/root/Book078",
+      "translation_world": [
+        -1.4328456671474736,
+        0.297388001563095,
+        1.1919219997987185
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "Toy016",
+      "model_name": "Toy016",
+      "path": "/root/Toy016",
+      "translation_world": [
+        -1.43180597505092,
+        -3.124354005080726,
+        0.6161203405891827
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Toy021_01",
+      "model_name": "Toy021",
+      "path": "/root/Toy021_01",
+      "translation_world": [
+        -1.4366135469313455,
+        -3.511409952130779,
+        0.567247809911244
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Sofa079",
+      "model_name": "Sofa079",
+      "path": "/root/Sofa079",
+      "translation_world": [
+        1.9512990958907075,
+        -3.5830501867375313,
+        0.4684180864132941
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849303,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881645
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.999998038849
+      }
+    },
+    {
+      "name": "Shelf175",
+      "model_name": "Shelf175",
+      "path": "/root/Shelf175",
+      "translation_world": [
+        -1.4235855060575813,
+        0.30562890028278167,
+        0.7624039649963379
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Table247",
+      "model_name": "Table247",
+      "path": "/root/Table247",
+      "translation_world": [
+        0.7675058194956005,
+        0.2536495118660992,
+        0.37745946645736694
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Chair115",
+      "model_name": "Chair115",
+      "path": "/root/Chair115",
+      "translation_world": [
+        1.1173261666086927,
+        0.6956009400090506,
+        0.5078125
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Chair115_01",
+      "model_name": "Chair115",
+      "path": "/root/Chair115_01",
+      "translation_world": [
+        0.4518973875743549,
+        -0.18404765069268222,
+        0.5078125
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.6081226496766364e-16,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.00000000000003
+      }
+    },
+    {
+      "name": "Chair115_02",
+      "model_name": "Chair115",
+      "path": "/root/Chair115_02",
+      "translation_world": [
+        1.107093771898071,
+        -0.18404765069268283,
+        0.5078125
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.6081226496766364e-16,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.00000000000003
+      }
+    },
+    {
+      "name": "Chair115_03",
+      "model_name": "Chair115",
+      "path": "/root/Chair115_03",
+      "translation_world": [
+        0.44315343239555405,
+        0.6956009400090497,
+        0.5078125
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Coaster008",
+      "model_name": "Coaster008",
+      "path": "/root/Coaster008",
+      "translation_world": [
+        1.1483293157394563,
+        -0.01079814692823644,
+        0.7564335291573736
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Cup054",
+      "model_name": "Cup054",
+      "path": "/root/Cup054",
+      "translation_world": [
+        1.145548886894517,
+        -0.007119599874532662,
+        0.7992066307153723
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Coaster008_01",
+      "model_name": "Coaster008",
+      "path": "/root/Coaster008_01",
+      "translation_world": [
+        0.456448373650413,
+        -0.01079814692823644,
+        0.7564335291573736
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Candlestick001",
+      "model_name": "Candlestick001",
+      "path": "/root/Candlestick001",
+      "translation_world": [
+        0.4585096131609505,
+        0.28894361412559416,
+        0.9224913406070551
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.6559140086174011,
+        "x": -0.0019509531962491361,
+        "y": -0.005921493872969523,
+        "z": 0.7548098720813012
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.0025846066937255225,
+          -0.007844746214494675,
+          0.9999658893007646
+        ],
+        "angle_degrees": 98.02201737396223
+      }
+    },
+    {
+      "name": "Ornaments023",
+      "model_name": "Ornaments023",
+      "path": "/root/Ornaments023",
+      "translation_world": [
+        1.0664007857967466,
+        0.4325499347227047,
+        0.8628184135683705
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "FruitBowl025",
+      "model_name": "FruitBowl025",
+      "path": "/root/FruitBowl025",
+      "translation_world": [
+        0.8051213928582494,
+        0.2596483810451278,
+        0.8387800098984747
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7080879211425781,
+        "x": 7.478473998920244e-05,
+        "y": 2.4321489982104752e-05,
+        "z": -0.7061242735862363
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.00010590875051725673,
+          3.444363937207776e-05,
+          -0.9999999937984861
+        ],
+        "angle_degrees": 89.84088894962646
+      }
+    },
+    {
+      "name": "Coaster008_02",
+      "model_name": "Coaster008",
+      "path": "/root/Coaster008_02",
+      "translation_world": [
+        0.456448373650413,
+        0.5737549839501725,
+        0.7564335291573736
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 6.123233995736766e-17,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.0
+      }
+    },
+    {
+      "name": "Coaster008_03",
+      "model_name": "Coaster008",
+      "path": "/root/Coaster008_03",
+      "translation_world": [
+        1.1483293157394563,
+        0.5737549839501627,
+        0.7564335291573736
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 6.123233995736766e-17,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.0
+      }
+    },
+    {
+      "name": "Calculator006",
+      "model_name": "Calculator006",
+      "path": "/root/Calculator006",
+      "translation_world": [
+        0.36671587824821233,
+        -2.8233323514325113,
+        0.3110429834403979
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "CoffeeTable032",
+      "model_name": "CoffeeTable032",
+      "path": "/root/CoffeeTable032",
+      "translation_world": [
+        0.41309838186313674,
+        -3.028299331665039,
+        0.1519056258914865
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "TissueBox013",
+      "model_name": "TissueBox013",
+      "path": "/root/TissueBox013",
+      "translation_world": [
+        0.43221961936130643,
+        -3.4545025937905685,
+        0.3590140646483099
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Remote029",
+      "model_name": "Remote029",
+      "path": "/root/Remote029",
+      "translation_world": [
+        0.5329155794892204,
+        -2.6634065665821764,
+        0.311648143230109
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "StorageFurniture458",
+      "model_name": "StorageFurniture458",
+      "path": "/root/StorageFurniture458",
+      "translation_world": [
+        -2.1326620090730817,
+        0.2570534621369114,
+        1.2000004053117457
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Window174_02",
+      "model_name": "Window174",
+      "path": "/root/Window174_02",
+      "translation_world": [
+        -6.534556050511726,
+        0.1990559616428235,
+        1.7504981642722595
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Window172_04",
+      "model_name": "Window172",
+      "path": "/root/Window172_04",
+      "translation_world": [
+        4.7362194392704735,
+        4.930405123622496,
+        1.7504981642722293
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Nightstand065",
+      "model_name": "Nightstand065",
+      "path": "/root/Nightstand065",
+      "translation_world": [
+        -6.1064410097702355,
+        -3.902306189760009,
+        0.25549501180648804
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Nightstand065_01",
+      "model_name": "Nightstand065",
+      "path": "/root/Nightstand065_01",
+      "translation_world": [
+        -6.1064410097702355,
+        -1.1943140603851257,
+        0.25549501180648804
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "TissueBox010",
+      "model_name": "TissueBox010",
+      "path": "/root/TissueBox010",
+      "translation_world": [
+        -6.180111779390759,
+        -4.040491494615971,
+        0.5344076342869939
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9425176382064819,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.33415640300565125
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 39.0424948373706
+      }
+    },
+    {
+      "name": "DesktopCalendar002",
+      "model_name": "DesktopCalendar002",
+      "path": "/root/DesktopCalendar002",
+      "translation_world": [
+        -6.296380909316471,
+        -1.402976203235528,
+        0.5793906998202629
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Cup054_01",
+      "model_name": "Cup054",
+      "path": "/root/Cup054_01",
+      "translation_world": [
+        -2.25986616237686,
+        -2.3197291049398716,
+        0.8123974469279338
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "DressingTable002",
+      "model_name": "DressingTable002",
+      "path": "/root/DressingTable002",
+      "translation_world": [
+        -2.121844888771114,
+        -2.8457081204606616,
+        0.4849640130996771
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7072705030441284,
+        "x": -0.0032208063951020154,
+        "y": 0.0019378641341928973,
+        "z": -0.7069330283785503
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.004555963207143813,
+          0.002741188576020198,
+          -0.999985864442316
+        ],
+        "angle_degrees": 89.97346466469776
+      }
+    },
+    {
+      "name": "Monitor005",
+      "model_name": "Monitor005",
+      "path": "/root/Monitor005",
+      "translation_world": [
+        -2.0488617130533293,
+        -2.8134446595266787,
+        1.0314208421942601
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Keyboard030",
+      "model_name": "Keyboard030",
+      "path": "/root/Keyboard030",
+      "translation_world": [
+        -2.270297815319249,
+        -2.817579311626534,
+        0.7813225552211546
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Mouse021",
+      "model_name": "Mouse021",
+      "path": "/root/Mouse021",
+      "translation_world": [
+        -2.2695058934759604,
+        -3.115399978252317,
+        0.7984328455661293
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.5405608415603637,
+        "x": -0.0032403236322371544,
+        "y": -0.0033323522726389845,
+        "z": 0.8412920850112884
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.003851544828204883,
+          -0.003960932801202407,
+          0.9999847381904289
+        ],
+        "angle_degrees": 114.55634814914558
+      }
+    },
+    {
+      "name": "Clock009",
+      "model_name": "Clock009",
+      "path": "/root/Clock009",
+      "translation_world": [
+        -1.8144221164947802,
+        -2.8097494673388344,
+        1.9920827782301673
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Book066",
+      "model_name": "Book066",
+      "path": "/root/Book066",
+      "translation_world": [
+        -2.0618319413945074,
+        -2.3476965843077444,
+        0.7970790802209781
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7834802865982056,
+        "x": -0.004561143801332851,
+        "y": 0.0052960434397504065,
+        "z": -0.6213773317422365
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.00733991256024024,
+          0.008522532385767506,
+          -0.9999367440620139
+        ],
+        "angle_degrees": 76.8393179868655
+      }
+    },
+    {
+      "name": "MedicineBottle020",
+      "model_name": "MedicineBottle020",
+      "path": "/root/MedicineBottle020",
+      "translation_world": [
+        -1.8687725587619168,
+        -2.2271903468892127,
+        1.0210556011198486
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7074807286262512,
+        "x": -0.002943092947305709,
+        "y": -0.003143796221093779,
+        "z": -0.7067195153465712
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.004164365416106171,
+          -0.004448352971792264,
+          -0.999981434935929
+        ],
+        "angle_degrees": 89.93938318794496
+      }
+    },
+    {
+      "name": "Usb009",
+      "model_name": "Usb009",
+      "path": "/root/Usb009",
+      "translation_world": [
+        -2.112612618299737,
+        -3.4172112464959383,
+        0.7760993929099179
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9684987664222717,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.2490183516099525
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          0.9999999999999999
+        ],
+        "angle_degrees": 28.838861807497484
+      }
+    },
+    {
+      "name": "PenHolder010",
+      "model_name": "PenHolder010",
+      "path": "/root/PenHolder010",
+      "translation_world": [
+        -2.0341014642925233,
+        -3.2647432938740923,
+        0.8257913670413204
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "PackagingTape012",
+      "model_name": "PackagingTape012",
+      "path": "/root/PackagingTape012",
+      "translation_world": [
+        -1.8890805909590251,
+        -3.385833536187627,
+        1.004436752576624
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7873059511184695,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.6165625185927558
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          -0.9999999999999999
+        ],
+        "angle_degrees": 76.13108721713822
+      }
+    },
+    {
+      "name": "Mop008",
+      "model_name": "Mop008",
+      "path": "/root/Mop008",
+      "translation_world": [
+        -4.207786824618474,
+        -0.24454718609343076,
+        0.75261914730075
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Toilet033",
+      "model_name": "Toilet033",
+      "path": "/root/Toilet033",
+      "translation_world": [
+        -6.049050107364519,
+        2.054834084860276,
+        0.39056286215783
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "ToiletBrush002",
+      "model_name": "ToiletBrush002",
+      "path": "/root/ToiletBrush002",
+      "translation_world": [
+        -6.325142461298889,
+        1.7432966579135882,
+        0.16959801316264755
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Trashcan077",
+      "model_name": "Trashcan077",
+      "path": "/root/Trashcan077",
+      "translation_world": [
+        -6.189641462839002,
+        1.4701982720915736,
+        0.14810769259929524
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.6856009364128113,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7279775793181246
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 266.5657714698132
+      }
+    },
+    {
+      "name": "PaperTowelHolder013",
+      "model_name": "PaperTowelHolder015",
+      "path": "/root/PaperTowelHolder013",
+      "translation_world": [
+        -6.311804545373816,
+        2.5669991609323075,
+        0.46989301531547584
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067811865476,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067811865475
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.0
+      }
+    },
+    {
+      "name": "TowelRack008",
+      "model_name": "TowelRack008",
+      "path": "/root/TowelRack008",
+      "translation_world": [
+        5.867784889660678,
+        1.4268308077861238,
+        1.2988486230412453
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Shampoo007",
+      "model_name": "Shampoo007",
+      "path": "/root/Shampoo007",
+      "translation_world": [
+        -4.309553839137516,
+        2.735492117068136,
+        1.4560580896580697
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.2508994638919834,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9680131502302618
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 209.06148839651738
+      }
+    },
+    {
+      "name": "Washstand004",
+      "model_name": "Washstand004",
+      "path": "/root/Washstand004",
+      "translation_world": [
+        6.114822702209774,
+        0.5165014278278819,
+        0.4999111294746399
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "SoapDish006",
+      "model_name": "SoapDish006",
+      "path": "/root/SoapDish006",
+      "translation_world": [
+        -4.196114649851014,
+        1.1608671390870837,
+        1.217527172404931
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Cup066_01",
+      "model_name": "Cup066",
+      "path": "/root/Cup066_01",
+      "translation_world": [
+        -4.127921668234161,
+        0.08905485441344116,
+        1.2462080613622388
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.6347044110298159,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7727550133252418
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 258.7961292646734
+      }
+    },
+    {
+      "name": "ToothBrush008",
+      "model_name": "ToothBrush008",
+      "path": "/root/ToothBrush008",
+      "translation_world": [
+        -4.122348383367973,
+        0.11255790115705852,
+        1.2926885946454942
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7884172797203065,
+        "x": 0.6151407912327325,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.9999999999999999,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 75.92430228524566
+      }
+    },
+    {
+      "name": "Washstand006",
+      "model_name": "Washstand006",
+      "path": "/root/Washstand006",
+      "translation_world": [
+        -4.252739759518953,
+        1.0068540900319398,
+        0.9060823506008819
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "MirrorCabinet004",
+      "model_name": "MirrorCabinet004",
+      "path": "/root/MirrorCabinet004",
+      "translation_world": [
+        -4.025826796072011,
+        1.5152252958991355,
+        1.808822736411903
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "MirrorCabinet004_01",
+      "model_name": "MirrorCabinet004",
+      "path": "/root/MirrorCabinet004_01",
+      "translation_world": [
+        -4.0258267960717005,
+        0.5029249757833227,
+        1.808822736411903
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Aromatherapy001",
+      "model_name": "Aromatherapy001",
+      "path": "/root/Aromatherapy001",
+      "translation_world": [
+        -4.157966574347302,
+        0.9954968727646023,
+        1.3241192156914692
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7067908048629762,
+        "x": -0.003472048701704008,
+        "y": -0.0014340774725827476,
+        "z": 0.7074126422822552
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.004908026152015945,
+          -0.0020271863513892283,
+          0.9999859007980002
+        ],
+        "angle_degrees": 269.94880527899454
+      }
+    },
+    {
+      "name": "Bed471",
+      "model_name": "Bed471",
+      "path": "/root/Bed471",
+      "translation_world": [
+        5.390098427679164,
+        3.6632037624325773,
+        0.37496078014371637
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "Nightstand023",
+      "model_name": "Nightstand023",
+      "path": "/root/Nightstand023",
+      "translation_world": [
+        6.187363848153878,
+        4.469970458906053,
+        0.28718420863160593
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Nightstand023_01",
+      "model_name": "Nightstand023",
+      "path": "/root/Nightstand023_01",
+      "translation_world": [
+        6.187363848153878,
+        2.8681198552649856,
+        0.2871842086315893
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "AlarmClock007",
+      "model_name": "AlarmClock007",
+      "path": "/root/AlarmClock007",
+      "translation_world": [
+        6.069810306608038,
+        4.302221891177834,
+        0.6469954217197813
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.8470725417137146,
+        "x": 0.001758020974758232,
+        "y": -0.0011200656595976627,
+        "z": -0.5314732014785298
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0033078007471796698,
+          -0.002107457236803989,
+          -0.9999923085095264
+        ],
+        "angle_degrees": 64.21064751463555
+      }
+    },
+    {
+      "name": "TableLamp033",
+      "model_name": "TableLamp033",
+      "path": "/root/TableLamp033",
+      "translation_world": [
+        6.234956425706729,
+        4.590103149413697,
+        0.7741030431205199
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "TableLamp033_01",
+      "model_name": "TableLamp033",
+      "path": "/root/TableLamp033_01",
+      "translation_world": [
+        6.234956425706696,
+        2.8630276347349612,
+        0.7741030431205311
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Cup054_02",
+      "model_name": "Cup054",
+      "path": "/root/Cup054_02",
+      "translation_world": [
+        6.074088326467073,
+        3.032003384017992,
+        0.6160609439574112
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "StorageFurniture461",
+      "model_name": "StorageFurniture461",
+      "path": "/root/StorageFurniture461",
+      "translation_world": [
+        3.2619962745007367,
+        4.050163237050387,
+        1.1349797248839983
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "ClotheRack007",
+      "model_name": "ClotheRack007",
+      "path": "/root/ClotheRack007",
+      "translation_world": [
+        6.137069999873287,
+        2.122138475584957,
+        0.8931956291198757
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Pen037",
+      "model_name": "Pen037",
+      "path": "/root/Pen037",
+      "translation_world": [
+        -2.202420943641492,
+        -2.5746787475780146,
+        0.7767470151473973
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9271171689033508,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.37477160394650455
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 44.02039454615738
+      }
+    },
+    {
+      "name": "Pencil009",
+      "model_name": "Pencil009",
+      "path": "/root/Pencil009",
+      "translation_world": [
+        -2.0701287288733643,
+        -2.604972906617645,
+        0.7754662402652674
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "Laptop023",
+      "model_name": "Laptop023",
+      "path": "/root/Laptop023",
+      "translation_world": [
+        4.983546220757277,
+        1.9888714257306677,
+        0.8079275956649448
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "Book077",
+      "model_name": "Book077",
+      "path": "/root/Book077",
+      "translation_world": [
+        5.3462612501815165,
+        1.8380836733062573,
+        0.867753647872948
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "Pen035",
+      "model_name": "Pen035",
+      "path": "/root/Pen035",
+      "translation_world": [
+        4.6802581872644975,
+        1.806256984590864,
+        0.8986298681608238
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.6705672740936277,
+        "x": 0.7369856976660547,
+        "y": -0.0570719551134886,
+        "z": -0.06272482993077294
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.9934447182323654,
+          -0.07693206604449057,
+          -0.08455204923798333
+        ],
+        "angle_degrees": 264.2217247934903
+      }
+    },
+    {
+      "name": "Usb008",
+      "model_name": "Usb008",
+      "path": "/root/Usb008",
+      "translation_world": [
+        5.413208131804591,
+        1.9951590374407866,
+        0.8063281691550922
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "PackagingTape002",
+      "model_name": "PackagingTape002",
+      "path": "/root/PackagingTape002",
+      "translation_world": [
+        5.206150311190668,
+        1.7815970707395243,
+        0.8102834539621728
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Cup066",
+      "model_name": "Cup066",
+      "path": "/root/Cup066",
+      "translation_world": [
+        -4.205401695265047,
+        1.9243896118170125,
+        1.2462080613622388
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.6347044110298159,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7727550133252418
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 258.7961292646734
+      }
+    },
+    {
+      "name": "Nightstand038",
+      "model_name": "Nightstand038",
+      "path": "/root/Nightstand038",
+      "translation_world": [
+        6.208399472402931,
+        -4.046661663928752,
+        0.27478241920470775
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Nightstand038_01",
+      "model_name": "Nightstand038",
+      "path": "/root/Nightstand038_01",
+      "translation_world": [
+        6.208399472402931,
+        -2.14995757496632,
+        0.27478241920469026
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "MirrorCabinet001",
+      "model_name": "MirrorCabinet001",
+      "path": "/root/MirrorCabinet001",
+      "translation_world": [
+        6.344617352383872,
+        0.5120358228575996,
+        1.7119336637111724
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "PaperTowelHolder016",
+      "model_name": "PaperTowelHolder016",
+      "path": "/root/PaperTowelHolder016",
+      "translation_world": [
+        4.599148115731506,
+        -0.43449949827309076,
+        0.4814684524861552
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.6081226496766364e-16,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.00000000000003
+      }
+    },
+    {
+      "name": "Aromatherapy006",
+      "model_name": "Aromatherapy006",
+      "path": "/root/Aromatherapy006",
+      "translation_world": [
+        6.301325147806656,
+        0.9241334555213127,
+        0.8670041534917411
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.707187831401825,
+        "x": -0.0011118764077048594,
+        "y": -0.002114702629711416,
+        "z": -0.7070216848731203
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.0015726109724308291,
+          -0.0029909840121324547,
+          -0.9999942904383847
+        ],
+        "angle_degrees": 89.98686449749363
+      }
+    },
+    {
+      "name": "Toothpaste005",
+      "model_name": "Toothpaste005",
+      "path": "/root/Toothpaste005",
+      "translation_world": [
+        6.029181946305599,
+        0.12425804400700093,
+        0.8045460709759149
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.3463945388793947,
+        "x": 0.0065913031601047105,
+        "y": -0.017107002141420004,
+        "z": 0.937909765721051
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.007026309567843108,
+          -0.018236013410959907,
+          0.9998090211579069
+        ],
+        "angle_degrees": 220.5338937340886
+      }
+    },
+    {
+      "name": "Cup067",
+      "model_name": "Cup067",
+      "path": "/root/Cup067",
+      "translation_world": [
+        6.176221664030777,
+        0.9294882209453244,
+        0.8410026496163325
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "ToothBrush010",
+      "model_name": "ToothBrush010",
+      "path": "/root/ToothBrush010",
+      "translation_world": [
+        6.2052585731445715,
+        0.9296294115540226,
+        0.8796731634768283
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.5579085350036619,
+        "x": 0.43529273351688264,
+        "y": -0.43464736420671485,
+        "z": -0.5570816560483959
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.5245107261219342,
+          -0.52373308133389,
+          -0.6712616164354626
+        ],
+        "angle_degrees": 112.17743589778014
+      }
+    },
+    {
+      "name": "Shampoo008",
+      "model_name": "Shampoo008",
+      "path": "/root/Shampoo008",
+      "translation_world": [
+        6.31718655700358,
+        0.828351347600923,
+        0.8814207325430159
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999898076057434,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.004514940157774288
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 0.5173757893563957
+      }
+    },
+    {
+      "name": "SoapDispenser007",
+      "model_name": "SoapDispenser007",
+      "path": "/root/SoapDispenser007",
+      "translation_world": [
+        4.444551303185723,
+        1.4344369646572923,
+        1.5258055299109075
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9687131643295288,
+        "x": 0.00041908806456321737,
+        "y": -0.001695495826939146,
+        "z": -0.24817686216439733
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0016886251344874338,
+          -0.006831635426725736,
+          -0.9999752383447059
+        ],
+        "angle_degrees": 28.740035895349962
+      }
+    },
+    {
+      "name": "TowelRack001",
+      "model_name": "TowelRack001",
+      "path": "/root/TowelRack001",
+      "translation_world": [
+        -5.8133551541783275,
+        2.7933448337039493,
+        1.0717403833875965
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "ClotheRack003",
+      "model_name": "ClotheRack003",
+      "path": "/root/ClotheRack003",
+      "translation_world": [
+        4.526123591154319,
+        -0.9447617488407957,
+        0.8885482549667358
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Mirror037",
+      "model_name": "Mirror037",
+      "path": "/root/Mirror037",
+      "translation_world": [
+        3.2265801572009347,
+        -1.5043234178026443,
+        0.829800009727478
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Keyboard030_01",
+      "model_name": "Keyboard030",
+      "path": "/root/Keyboard030_01",
+      "translation_world": [
+        3.357771134661913,
+        -2.8596074553326023,
+        0.7602905224158136
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Mouse021_01",
+      "model_name": "Mouse021",
+      "path": "/root/Mouse021_01",
+      "translation_world": [
+        3.3769699315769577,
+        -2.542361766554717,
+        0.7784272846457828
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.8412920236587522,
+        "x": -0.0033323493257169058,
+        "y": 0.0032403206895391585,
+        "z": -0.5405609370810674
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.006164385762106584,
+          0.005994145502424881,
+          -0.9999630346007155
+        ],
+        "angle_degrees": 65.44638667677499
+      }
+    },
+    {
+      "name": "Book079",
+      "model_name": "Book079",
+      "path": "/root/Book079",
+      "translation_world": [
+        0.40416061483559673,
+        -3.1414654994363875,
+        0.33208951402617465
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Bed472",
+      "model_name": "Bed472",
+      "path": "/root/Bed472",
+      "translation_world": [
+        5.40847842094768,
+        -3.1039496158740807,
+        0.6271529197692871
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Book080",
+      "model_name": "Book080",
+      "path": "/root/Book080",
+      "translation_world": [
+        3.168288715062025,
+        -3.2353909554576266,
+        0.76705645804542
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "Clock015",
+      "model_name": "Clock015",
+      "path": "/root/Clock015",
+      "translation_world": [
+        3.054491130186049,
+        -2.8824755551449606,
+        1.7169111967086792
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "PenHolder016",
+      "model_name": "PenHolder016",
+      "path": "/root/PenHolder016",
+      "translation_world": [
+        3.1495644576702055,
+        -2.427193111298558,
+        0.8012605146533321
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Pencil011",
+      "model_name": "Pencil011",
+      "path": "/root/Pencil011",
+      "translation_world": [
+        3.2183046340942383,
+        -2.5574283599853516,
+        0.7553481469932494
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Usb005",
+      "model_name": "Usb005",
+      "path": "/root/Usb005",
+      "translation_world": [
+        3.37216854095459,
+        -3.242105256392093,
+        0.7561146021204888
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Humidifier003_01",
+      "model_name": "Humidifier003",
+      "path": "/root/Humidifier003_01",
+      "translation_world": [
+        3.283709466732353,
+        -3.8732648726516032,
+        0.16062885522796977
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Humidifier004",
+      "model_name": "Humidifier004",
+      "path": "/root/Humidifier004",
+      "translation_world": [
+        3.269958900662618,
+        3.0529219984836056,
+        0.12854894995684862
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Counter093",
+      "model_name": "Counter093",
+      "path": "/root/Counter093",
+      "translation_world": [
+        0.1783618383249523,
+        3.729248794945442,
+        1.3843190670013428
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "RangeHood032",
+      "model_name": "RangeHood032",
+      "path": "/root/RangeHood032",
+      "translation_world": [
+        1.033911128709805,
+        4.517420427880075,
+        1.6369927720164688
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "TableLamp033_02",
+      "model_name": "TableLamp033",
+      "path": "/root/TableLamp033_02",
+      "translation_world": [
+        6.25940087407992,
+        -2.26682713916509,
+        0.7485770043610025
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "DesktopCalendar006",
+      "model_name": "DesktopCalendar006",
+      "path": "/root/DesktopCalendar006",
+      "translation_world": [
+        6.081312976224576,
+        2.737381256295856,
+        0.6649703778154967
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "DesktopCalendar004",
+      "model_name": "DesktopCalendar004",
+      "path": "/root/DesktopCalendar004",
+      "translation_world": [
+        6.322805476698816,
+        -2.0828971862791588,
+        0.6133389040054124
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Cup054_03",
+      "model_name": "Cup054",
+      "path": "/root/Cup054_03",
+      "translation_world": [
+        3.281824716280792,
+        -2.4219339246773224,
+        0.7925694425594766
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "AlarmClock008",
+      "model_name": "AlarmClock008",
+      "path": "/root/AlarmClock008",
+      "translation_world": [
+        6.139782905578613,
+        -2.057155153340259,
+        0.6081299232234028
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.8957086205482483,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.4446415039956956
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "angle_degrees": 52.80080915672752
+      }
+    },
+    {
+      "name": "AlarmClock006",
+      "model_name": "AlarmClock006",
+      "path": "/root/AlarmClock006",
+      "translation_world": [
+        -6.008797645568848,
+        -3.6938063446719505,
+        0.5127749805637843
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Basket073",
+      "model_name": "Basket073",
+      "path": "/root/Basket073",
+      "translation_world": [
+        -6.1569632500124865,
+        0.4016096965142169,
+        0.2007078230381012
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Cinnamon009",
+      "model_name": "Cinnamon009",
+      "path": "/root/Cinnamon009",
+      "translation_world": [
+        0.47492653131484985,
+        4.749876976013184,
+        0.9184198952147307
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Clock011",
+      "model_name": "Clock011",
+      "path": "/root/Clock011",
+      "translation_world": [
+        5.001670996269694,
+        1.7244872558760693,
+        1.8610148360008691
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "DressingTable003",
+      "model_name": "DressingTable003",
+      "path": "/root/DressingTable003",
+      "translation_world": [
+        4.985099149202284,
+        1.9270803647919887,
+        0.40015822649001825
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.00023863062961005518,
+        "x": 0.0009071771637533449,
+        "y": -0.003647730918599893,
+        "z": 0.9999929070469259
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0009071771895827561,
+          -0.003647731022459145,
+          0.9999929355190138
+        ],
+        "angle_degrees": 180.02734505613793
+      }
+    },
+    {
+      "name": "MedicineBottle021",
+      "model_name": "MedicineBottle021",
+      "path": "/root/MedicineBottle021",
+      "translation_world": [
+        4.755383823136851,
+        1.8180917053521464,
+        0.8547325393821458
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7074807286262512,
+        "x": -0.002943092947305709,
+        "y": -0.003143796221093779,
+        "z": -0.7067195153465712
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.004164365416106171,
+          -0.004448352971792264,
+          -0.999981434935929
+        ],
+        "angle_degrees": 89.93938318794496
+      }
+    },
+    {
+      "name": "Mirror039",
+      "model_name": "Mirror039",
+      "path": "/root/Mirror039",
+      "translation_world": [
+        -3.603718825063143,
+        -0.028406835582331064,
+        0.7670630216599267
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Monitor007",
+      "model_name": "Monitor007",
+      "path": "/root/Monitor007",
+      "translation_world": [
+        3.1516461005319383,
+        -2.8458963023872164,
+        0.9973168844559925
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "ToiletBrush006",
+      "model_name": "ToiletBrush006",
+      "path": "/root/ToiletBrush006",
+      "translation_world": [
+        5.482348896476771,
+        -0.3251734695576862,
+        0.17748263478339021
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "ToothBrush007",
+      "model_name": "ToothBrush007",
+      "path": "/root/ToothBrush007",
+      "translation_world": [
+        6.230509400625093,
+        0.1223304639947362,
+        0.8861635690326893
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.5579085350036619,
+        "x": 0.43529273351688264,
+        "y": -0.43464736420671485,
+        "z": -0.5570816560483959
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.5245107261219342,
+          -0.52373308133389,
+          -0.6712616164354626
+        ],
+        "angle_degrees": 112.17743589778014
+      }
+    },
+    {
+      "name": "ToothBrush011",
+      "model_name": "ToothBrush011",
+      "path": "/root/ToothBrush011",
+      "translation_world": [
+        -4.3354073151018975,
+        1.300134157120845,
+        1.3129238233765397
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Toothpaste007",
+      "model_name": "Toothpaste007",
+      "path": "/root/Toothpaste007",
+      "translation_world": [
+        6.047740981016406,
+        0.9263689121573432,
+        0.8780996246018147
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.3463945388793947,
+        "x": 0.0065913031601047105,
+        "y": -0.017107002141420004,
+        "z": 0.937909765721051
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.007026309567843108,
+          -0.018236013410959907,
+          0.9998090211579069
+        ],
+        "angle_degrees": 220.5338937340886
+      }
+    },
+    {
+      "name": "Trashcan087",
+      "model_name": "Trashcan087",
+      "path": "/root/Trashcan087",
+      "translation_world": [
+        -6.03984915164929,
+        2.503769072800141,
+        0.22499999403953552
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.6856009364128113,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7279775793181246
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 266.5657714698132
+      }
+    },
+    {
+      "name": "Trashcan087_01",
+      "model_name": "Trashcan087",
+      "path": "/root/Trashcan087_01",
+      "translation_world": [
+        4.5389855799490615,
+        -0.13897027337095197,
+        0.22499999403955037
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.6856009364128113,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7279775793181246
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 266.5657714698132
+      }
+    },
+    {
+      "name": "WallArt044",
+      "model_name": "WallArt044",
+      "path": "/root/WallArt044",
+      "translation_world": [
+        6.39808414462826,
+        -3.1021151368262356,
+        2.0988202959505853
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "WashingMachine061",
+      "model_name": "WashingMachine061",
+      "path": "/root/WashingMachine061",
+      "translation_world": [
+        -6.146300811229082,
+        -0.14017017137968238,
+        0.42499980330467224
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Switch028",
+      "model_name": "Switch028",
+      "path": "/root/Switch028",
+      "translation_world": [
+        -3.007627248764038,
+        4.828958609005323,
+        1.25
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Switch029",
+      "model_name": "Switch029",
+      "path": "/root/Switch029",
+      "translation_world": [
+        4.104158047981759,
+        1.7194357396063453,
+        1.25
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 6.123233995736766e-17,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.0
+      }
+    },
+    {
+      "name": "Switch029_01",
+      "model_name": "Switch029",
+      "path": "/root/Switch029_01",
+      "translation_world": [
+        4.210546475089082,
+        0.11099058653038345,
+        1.25
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Switch029_02",
+      "model_name": "Switch029",
+      "path": "/root/Switch029_02",
+      "translation_world": [
+        4.087905497901476,
+        -0.6890145375558744,
+        1.25
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Switch029_03",
+      "model_name": "Switch029",
+      "path": "/root/Switch029_03",
+      "translation_world": [
+        -1.8055160591107797,
+        -1.7698500354203395,
+        1.25
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Switch029_04",
+      "model_name": "Switch029",
+      "path": "/root/Switch029_04",
+      "translation_world": [
+        -4.688838167183202,
+        -0.44705082596163037,
+        1.25
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.6081226496766364e-16,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.00000000000003
+      }
+    },
+    {
+      "name": "Sofa207",
+      "model_name": "Sofa207",
+      "path": "/root/Sofa207",
+      "translation_world": [
+        2.2708398280366398,
+        -1.5524489455639083,
+        0.38530012453828
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.23017448186874384,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9731493759420777
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 206.61468887627206
+      }
+    },
+    {
+      "name": "Door180",
+      "model_name": "Door180",
+      "path": "/root/Door180",
+      "translation_world": [
+        -2.4773158301810216,
+        4.959659637533534,
+        1.0478031950643574
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114270828118907e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.00000196115099
+      }
+    },
+    {
+      "name": "Refrigerator086",
+      "model_name": "Refrigerator086",
+      "path": "/root/Refrigerator086",
+      "translation_world": [
+        2.4034282973291847,
+        4.405171737105209,
+        0.8941798806190491
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Bed005",
+      "model_name": "Bed005",
+      "path": "/root/Bed005",
+      "translation_world": [
+        -5.397852429868169,
+        -2.56289056704389,
+        0.42141997814178467
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "ShowerHead003",
+      "model_name": "ShowerHead003",
+      "path": "/root/ShowerHead003",
+      "translation_world": [
+        -4.9485533193440885,
+        2.5569732432161882,
+        1.4787074072339779
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "ShowerHead003_01",
+      "model_name": "ShowerHead003",
+      "path": "/root/ShowerHead003_01",
+      "translation_world": [
+        5.149106385947434,
+        1.2283377487369314,
+        1.4787074072339053
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "ClotheRack002",
+      "model_name": "ClotheRack007",
+      "path": "/root/ClotheRack002",
+      "translation_world": [
+        -4.267683852813804,
+        -0.7972859876253613,
+        0.8931956291198793
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -1.7114271050163512e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 180.000001961151
+      }
+    },
+    {
+      "name": "Chair025",
+      "model_name": "Chair025",
+      "path": "/root/Chair025",
+      "translation_world": [
+        -2.401186050202652,
+        -2.8284949920850124,
+        0.43549999594688416
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Chair025_01",
+      "model_name": "Chair025",
+      "path": "/root/Chair025_01",
+      "translation_world": [
+        4.958209774863617,
+        2.09309259418304,
+        0.43549999594688416
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999989867210388,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0014235718793334702
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 0.16312937613715478
+      }
+    },
+    {
+      "name": "Chair025_02",
+      "model_name": "Chair025",
+      "path": "/root/Chair025_02",
+      "translation_world": [
+        3.387126189093415,
+        -2.819559223655598,
+        0.43549999594688416
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "MugTree001",
+      "model_name": "MugTree001",
+      "path": "/root/MugTree001",
+      "translation_world": [
+        -1.4456712007522583,
+        2.765443801879883,
+        1.1378248929134613
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "DressingTable001",
+      "model_name": "DressingTable001",
+      "path": "/root/DressingTable001",
+      "translation_world": [
+        3.275667091840052,
+        -2.8457081204606727,
+        0.3750039041042328
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7069330215454102,
+        "x": -0.0019378641341749733,
+        "y": -0.0032208063950722615,
+        "z": 0.7072705098740082
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.00273988062624673,
+          -0.004553789343186878,
+          0.9999858779286694
+        ],
+        "angle_degrees": 90.0281554965385
+      }
+    },
+    {
+      "name": "Mouse021_02",
+      "model_name": "Mouse021",
+      "path": "/root/Mouse021_02",
+      "translation_world": [
+        4.672298874099219,
+        1.9449097232702868,
+        0.8283664499555454
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9688472747802735,
+        "x": -0.004642239254632311,
+        "y": -0.00023199978492874886,
+        "z": 0.2476153346253815
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.01874448371394335,
+          -0.0009367712329552764,
+          0.9998238678837161
+        ],
+        "angle_degrees": 28.678048704239004
+      }
+    },
+    {
+      "name": "PenHolder019",
+      "model_name": "PenHolder019",
+      "path": "/root/PenHolder019",
+      "translation_world": [
+        4.647515273445456,
+        1.7905802592856845,
+        0.8756033825202411
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Shelf202",
+      "model_name": "Shelf202",
+      "path": "/root/Shelf202",
+      "translation_world": [
+        4.519974934724481,
+        1.4422896847261755,
+        1.4950605034458118
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Shelf204",
+      "model_name": "Shelf204",
+      "path": "/root/Shelf204",
+      "translation_world": [
+        -1.839614625094539,
+        4.376979884869928,
+        1.392181855620062
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "SoapDish008",
+      "model_name": "SoapDish008",
+      "path": "/root/SoapDish008",
+      "translation_world": [
+        6.319276410332575,
+        0.16899392691464907,
+        0.8028236498370314
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "StorageFurniture454",
+      "model_name": "StorageFurniture454",
+      "path": "/root/StorageFurniture454",
+      "translation_world": [
+        5.45915156178125,
+        -1.0221214857979857,
+        1.1849423646927675
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "Toothpaste005_01",
+      "model_name": "Toothpaste005",
+      "path": "/root/Toothpaste005_01",
+      "translation_world": [
+        6.029181946305599,
+        0.12425804400700093,
+        0.8045460709759149
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.3463945388793947,
+        "x": 0.0065913031601047105,
+        "y": -0.017107002141420004,
+        "z": 0.937909765721051
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.007026309567843108,
+          -0.018236013410959907,
+          0.9998090211579069
+        ],
+        "angle_degrees": 220.5338937340886
+      }
+    },
+    {
+      "name": "Toilet041",
+      "model_name": "Toilet041",
+      "path": "/root/Toilet041",
+      "translation_world": [
+        5.018841113439092,
+        -0.11364610623617223,
+        0.3597351014614072
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.7114270950583586e-08,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9999999999999999
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 179.99999803884901
+      }
+    },
+    {
+      "name": "SandwichBread015_01",
+      "model_name": "SandwichBread015",
+      "path": "/root/SandwichBread015_01",
+      "translation_world": [
+        -1.1597382327880756,
+        2.7549246246388925,
+        1.0312546823385342
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071006894111632,
+        "x": 0.7071009242158213,
+        "y": -0.002906699417204277,
+        "z": -0.0029067345746312864
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.9999831021409906,
+          -0.004110658324242516,
+          -0.004110708043924276
+        ],
+        "angle_degrees": 90.00098721020672
+      }
+    },
+    {
+      "name": "SandwichBread015",
+      "model_name": "SandwichBread015",
+      "path": "/root/SandwichBread015",
+      "translation_world": [
+        -1.1610515759674467,
+        2.7967602251396757,
+        1.0312546823385842
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071006894111632,
+        "x": 0.7071009242158213,
+        "y": -0.002906699417204277,
+        "z": -0.0029067345746312864
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.9999831021409906,
+          -0.004110658324242516,
+          -0.004110708043924276
+        ],
+        "angle_degrees": 90.00098721020672
+      }
+    },
+    {
+      "name": "Sink083",
+      "model_name": "Sink083",
+      "path": "/root/Sink083",
+      "translation_world": [
+        -1.2329931592841794,
+        3.7401594275203554,
+        0.9242478088735334
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "Bowl014",
+      "model_name": "Bowl014",
+      "path": "/root/Bowl014",
+      "translation_world": [
+        -1.4265973000090704,
+        4.324286703233895,
+        0.8971431308867106
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7146700620651245,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.6994617233186039
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          0.9999999999999999
+        ],
+        "angle_degrees": 88.76766785031776
+      }
+    },
+    {
+      "name": "DishRack056",
+      "model_name": "DishRack056",
+      "path": "/root/DishRack056",
+      "translation_world": [
+        -1.3864919222653054,
+        4.648630158136256,
+        0.9352495985458688
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.99999996669262,
+        "x": -1.8317425635749462e-05,
+        "y": -0.00025744738777341874,
+        "z": -2.706801746449614e-07
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.07097071934153468,
+          -0.9974778479361888,
+          -0.0010487481749920668
+        ],
+        "angle_degrees": 0.029575892758666924
+      }
+    },
+    {
+      "name": "IceCubeTray018",
+      "model_name": "IceCubeTray018",
+      "path": "/root/IceCubeTray018",
+      "translation_world": [
+        -1.12911344443364,
+        3.2861949591786215,
+        0.8722295683701704
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7100076675415039,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7041939448988987
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 89.52892163140015
+      }
+    },
+    {
+      "name": "Fork034",
+      "model_name": "Fork034",
+      "path": "/root/Fork034",
+      "translation_world": [
+        -0.953342345033268,
+        4.695939066707174,
+        0.9537020403423604
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.99932062625885,
+        "x": -0.03682140279593071,
+        "y": -0.0009365050125283831,
+        "z": 0.0012622155605113942
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.9990902674340953,
+          -0.02541057570798894,
+          0.03424821397761008
+        ],
+        "angle_degrees": 4.224220644232135
+      }
+    },
+    {
+      "name": "KnifeBlock014",
+      "model_name": "KnifeBlock014",
+      "path": "/root/KnifeBlock014",
+      "translation_world": [
+        -0.1350597102744,
+        4.685266715497039,
+        1.002132771724966
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999421834945679,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.010753123644595436
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "angle_degrees": 1.2322409508820509
+      }
+    },
+    {
+      "name": "Wine029",
+      "model_name": "Wine029",
+      "path": "/root/Wine029",
+      "translation_world": [
+        0.1285704671383282,
+        4.709352813937888,
+        1.009850144622066
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9993290305137634,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.036626339872033134
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "angle_degrees": 4.1980083411972124
+      }
+    },
+    {
+      "name": "CuttingBoard005",
+      "model_name": "CuttingBoard005",
+      "path": "/root/CuttingBoard005",
+      "translation_world": [
+        -0.20610917929276465,
+        4.35947374004038,
+        0.8690412044966183
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "TableKnife027",
+      "model_name": "TableKnife027",
+      "path": "/root/TableKnife027",
+      "translation_world": [
+        -0.20806110374580156,
+        4.369465834482047,
+        0.8858341576720605
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9021283388137816,
+        "x": -0.006706495988647761,
+        "y": -0.0361060933917713,
+        "z": 0.42990212053515825
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.015543445019474142,
+          -0.08368201195571788,
+          0.9963712772817017
+        ],
+        "angle_degrees": 51.12149275767212
+      }
+    },
+    {
+      "name": "Kettle077",
+      "model_name": "Kettle077",
+      "path": "/root/Kettle077",
+      "translation_world": [
+        0.8795867889377655,
+        4.36550839730788,
+        1.032983648924768
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.0767172574996946,
+        "x": -0.0011089232473823277,
+        "y": -7.041519104066581e-05,
+        "z": 0.9970522693082133
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.0011122010278577957,
+          -7.062332585875559e-05,
+          0.9999993790104169
+        ],
+        "angle_degrees": 188.79979650133026
+      }
+    },
+    {
+      "name": "Pot105",
+      "model_name": "Pot105",
+      "path": "/root/Pot105",
+      "translation_world": [
+        1.2033110748385518,
+        4.369230127712052,
+        0.9688818186622079
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999068379402162,
+        "x": -0.00027850381096891874,
+        "y": -0.0001162176719550597,
+        "z": -0.013646405001987412
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          -0.020403596135943242,
+          -0.008514276462433076,
+          -0.999755570307584
+        ],
+        "angle_degrees": 1.5641937226022853
+      }
+    },
+    {
+      "name": "Milk019",
+      "model_name": "Milk019",
+      "path": "/root/Milk019",
+      "translation_world": [
+        0.35587358587523565,
+        4.77203215198415,
+        0.9353227306678024
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7041915059089661,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7100100865520592
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.5285279917319
+      }
+    },
+    {
+      "name": "Dishwasher070",
+      "model_name": "Dishwasher070",
+      "path": "/root/Dishwasher070",
+      "translation_world": [
+        -1.158119743908099,
+        3.0038978365835525,
+        0.4074000120162964
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7071067690849305,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881643
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.00000196115097
+      }
+    },
+    {
+      "name": "PaperTowelHolder012",
+      "model_name": "PaperTowelHolder012",
+      "path": "/root/PaperTowelHolder012",
+      "translation_world": [
+        -1.2231576094396102,
+        4.244504318590238,
+        1.0215727907268535
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "UtensilRack010",
+      "model_name": "UtensilRack010",
+      "path": "/root/UtensilRack010",
+      "translation_world": [
+        0.2724992006396639,
+        4.771020877156113,
+        1.3671101150704215
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.9999915361404419,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.004114322238144737
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "angle_degrees": 0.4714679297518895
+      }
+    },
+    {
+      "name": "CoffeeMachine093",
+      "model_name": "CoffeeMachine093",
+      "path": "/root/CoffeeMachine093",
+      "translation_world": [
+        -1.239893745191344,
+        3.093719869426104,
+        1.0636009433488327
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7184289693832397,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.6956003277392384
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 88.15014978779408
+      }
+    },
+    {
+      "name": "Scissor050",
+      "model_name": "Scissor050",
+      "path": "/root/Scissor050",
+      "translation_world": [
+        5.285543128612226,
+        2.038719937410831,
+        0.806023900223778
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Cup059",
+      "model_name": "Cup059",
+      "path": "/root/Cup059",
+      "translation_world": [
+        6.197619624728485,
+        0.12218927338603941,
+        0.8549652398249791
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "Stove068",
+      "model_name": "Stove068",
+      "path": "/root/Stove068",
+      "translation_world": [
+        1.042860441826121,
+        4.4580157102401,
+        0.4587000012397766
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "angle_degrees": 0.0
+      }
+    },
+    {
+      "name": "TableLamp033_03",
+      "model_name": "TableLamp033",
+      "path": "/root/TableLamp033_03",
+      "translation_world": [
+        6.25940087407992,
+        -4.010927063959698,
+        0.7485770043609945
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": -0.7071067690849306,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067932881642
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 269.99999803884907
+      }
+    },
+    {
+      "name": "TableLamp009_02",
+      "model_name": "TableLamp009",
+      "path": "/root/TableLamp009_02",
+      "translation_world": [
+        -6.108001596794706,
+        -1.1628762187812351,
+        0.7728792953973169
+      ],
+      "rotation_world_quat_wxyz": {
+        "w": 0.7063623070716857,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7078504723092057
+      },
+      "rotation_world_axis_angle": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "angle_degrees": 90.12058377225704
+      }
+    }
+  ]
+}

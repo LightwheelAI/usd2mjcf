@@ -65,7 +65,11 @@ def export_mesh_subset_to_obj(mesh:UsdGeom.Mesh, subset:UsdGeom.Subset, material
         uvs = st_primvar.Get()
         if st_primvar.GetIndicesAttr().IsDefined():
             uv_indices = st_primvar.GetIndicesAttr().Get()
+        # else:
+        #     uv_indices = st_primvar.GetIndices()
+
         uv_interpolation = st_primvar.GetInterpolation()
+    
         
     #get normals
     normals_primvar = primvar_api.GetPrimvar("normals")
@@ -74,8 +78,8 @@ def export_mesh_subset_to_obj(mesh:UsdGeom.Mesh, subset:UsdGeom.Subset, material
         if normals_primvar.GetIndicesAttr().IsDefined():
             normal_indices = normals_primvar.GetIndicesAttr().Get()
         normal_interpolation = normals_primvar.GetInterpolation()
-    # else:
-    #     normals = mesh.GetNormalsAttr().Get()
+    else:
+        normals = mesh.GetNormalsAttr().Get()
 
  
     # Get faces for this subset
@@ -131,17 +135,17 @@ def export_mesh_to_obj(mesh, obj_file_path, mesh_material,mtl_file_path):
     normal_indices = None
     normal_interpolation = None
     primvar_api = UsdGeom.PrimvarsAPI(mesh)
+
     #get normals
     normals_primvar = primvar_api.GetPrimvar("normals")
     if normals_primvar and normals_primvar.IsDefined():
         normals = normals_primvar.Get()
-        normal_interpolation = normals_primvar.GetInterpolation()
         if normals_primvar.GetIndicesAttr().IsDefined():
             normal_indices = normals_primvar.GetIndicesAttr().Get()
-    #直接从mesh获取法线的效果其差故而抛弃
-    # else:
-    #     normals = mesh.GetNormalsAttr().Get() 
-    #normals = mesh.GetNormalsAttr().Get() 
+        normal_interpolation = normals_primvar.GetInterpolation()
+    else:
+        normals = mesh.GetNormalsAttr().Get()
+
     #get uvs
     st_primvar = primvar_api.GetPrimvar("st")
     if st_primvar and st_primvar.IsDefined():
@@ -149,7 +153,8 @@ def export_mesh_to_obj(mesh, obj_file_path, mesh_material,mtl_file_path):
         uv_interpolation = st_primvar.GetInterpolation()
         if st_primvar.GetIndicesAttr().IsDefined():
             uv_indices = st_primvar.GetIndicesAttr().Get()
-
+        # else:
+        #     uv_indices = st_primvar.GetIndices()
 
     # Get material subsets
     default_faces = set(range(len(face_vertex_counts)))  # Track faces not in any subset
@@ -240,17 +245,17 @@ def write_faces(obj_file, face_indices, face_vertex_counts, face_vertex_indices,
                     uv_idx = idx
                 elif has_uvs and uv_interpolation == "faceVarying" and uv_indices is not None:
                     uv_idx = uv_indice[i]
-                elif has_uvs:
-                    uv_idx = face_idx*3+i
-                  
+                elif has_uvs and uv_interpolation == "faceVarying" and uv_indices is None:
+                    uv_idx = vertex_offset + i
+                
                 if has_normals and normal_interpolation == "vertex" and normal_indices is not None:
                     normal_idx = normal_indices[idx]
                 elif has_normals and normal_interpolation == "vertex" and normal_indices is None:
                     normal_idx = idx
                 elif has_normals and normal_interpolation == "faceVarying" and normal_indices is not None:
                     normal_idx = normal_indice[i]
-                elif has_normals:
-                    normal_idx = face_idx*3+i
+                elif has_normals and normal_interpolation == "faceVarying" and normal_indices is None:
+                    normal_idx = vertex_offset + i
                 
                 v = idx
                 vt = None
