@@ -196,16 +196,19 @@ def merge_scene(
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="按 result.json 批量合并 MuJoCo scene.xml")
     parser.add_argument("--result", default="result.json", help="usdinfo 导出的 result.json 路径")
-    parser.add_argument("--assets-dir", default="Assets", help="资产目录路径")
+    parser.add_argument("--assets-dir", default=None, help="资产目录路径（默认: result.json 所在目录下的 Assets）")
     parser.add_argument("--output", default="scene_merged.xml", help="输出场景路径")
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
+    result_json = Path(args.result)
+    assets_dir = Path(args.assets_dir) if args.assets_dir else result_json.parent / "Assets"
+
     merge_scene(
-        result_json=Path(args.result),
-        assets_dir=Path(args.assets_dir),
+        result_json=result_json,
+        assets_dir=assets_dir,
         output_xml=Path(args.output),
     )
 

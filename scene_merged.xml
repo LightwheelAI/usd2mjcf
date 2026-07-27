@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<mujoco model="scene">
+    <compiler angle="radian" coordinate="local" inertiafromgeom="true" />
+    <option integrator="RK4" timestep="0.01" />
+    <asset>
+    </asset>
+    <worldbody>
+    </worldbody>
+
+</mujoco>
